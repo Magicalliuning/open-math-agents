@@ -1,0 +1,33 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Lean source bytes 483829
+52443c64c4ad7fa20cfa37e03931e2177d271e7eb9ce2a166e23b6959d2cb2ad  Ququart.lean
+rustc 1.100.1 (20ddd0171 2026-11-25)
+f342c38d4f148cd29369b89eeb63ca2e82817dcf34f69ec481566659725062e7  pack.rs
+63b38a438ccf22a15ff8dae3385d182b6d34f17fed61042657b686dbbae8d5f5  Unpack.lean
+9 bytes 181514 nodes 22532 gp 193429 cuts 16212 shortage 730 lower 3021 impossible 366 agree 1120
+Bridge 10516
+Local 9295
+Identities 9542
+Signed 3707
+Support 15650
+Relabel 5069
+Unpack 6263
+Cycles 4898
+OldData 11219
+Eight 97457
+Catalogue 1324
+ExtraData 56387
+ImpossibleData 38006
+Extension 6766
+Verify9 6877
+Descent 5809
+Game 4167
+Checked9 187438
+Final 2227
+total 483829 bytes
+PASS byte-identical packing from the modular sources
+'Ququart.Coverage.all9checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.no_advantage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.universal_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.uniform_decoder' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS self-contained single-file kernel proof under 500000 bytes

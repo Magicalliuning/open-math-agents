@@ -1,0 +1,89 @@
+rustc 1.100.1 (20ddd0171 2026-11-25)
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+01f89070ca1be1f72af81566a8b31a0bd9558b1e5eebba0fa25dcab9f11d4d0d  Bridge.lean
+d7dce8e5c03ffff1416348afe9e9baadd1fcfe236d40c517fcd83f0a01ac1029  Local.lean
+390cbbc7183898059386e8e402c1c5e3cfd34415b5c58845389ea01846eb6f7d  Identities.lean
+74db6ee61188070dd04cd8d00c03f0a9cd713bb005f3afdd39e1fc200cdbce80  Cycles.lean
+d484d0de45f3349c35b6fddbb3a244c16a16190e4d563017efb3bf84762d7ff0  Signed.lean
+93af17bd70ac9e584854d247ab9f208fb986d0f09024b9a54885c3b2ab5d5a8b  OldData.lean
+61ef1c1d399e2def6ba6a4424169393834d8668ca8ecc99349ba506d906003e4  Support.lean
+d1442c273dad4aa773af8fa73f67ed2674808e37fb0144a76826bd0cde12486f  Relabel.lean
+71f720dcc01986c38df4ec921fa79b21502c667fa33012e9fba5bc2506f644f9  Eight.lean
+ff55d0d1a05ceb8984f2f26ce5e9383979c3c22c111e9cc8adc8198fa333a41b  Catalogue.lean
+55736e16239b65c8e716360794d5b75d660384171893332dc1feccbeb3e272fc  ExtraData.lean
+19ba187a760d3fce029a011487d2ac92288f0c9e4dbea04eb7d21749b8dcb451  ImpossibleData.lean
+939beb0198aa4d7406431d8aed9ebf7c7a41edfa1bf41e26bb6eaa6194932a74  Extension.lean
+1887e788c3c5e36db8d028c3e76e9c790d2accfdd700ffaa02f30ac34100ce52  Verify9.lean
+f092362099f92f9fe0c42147fe4dc8121e715a59fa3a4eecd809e17e15be22da  Descent.lean
+870f951ef3dd9be2305eba9b92fa958fb4ed6d09e8c50d67a13063936af7dca3  Game.lean
+60dd22010f609d7e0c27d82f22e71b95649b3da478445bd288c19889729d5c86  Final.lean
+a3d5461186c6618686224e682dd0c75444c17ee55e13319993c60de5580fd6eb  certificate.tsv
+0269fd97b25808e0d1afb331430f6d54bb3376120de80340f1a8b3256a75f677  make8.rs
+1f5d7e4e4a718ad13fd6bdc7dd79480dce8adcac8fa88321a70ef60faf90e10b  make9.rs
+9716c418489f91add2ae2b1c2d67991acc2580395cd180786def009a5f14e503  scripts/verify.sh
+stats [4157, 339, 5, 460, 844, 1743, 286, 10732], parts 49
+largest row (bytes, index) (27327, 301)
+bytes 4373386 nodes 22532 gp 193429 cuts 16212 shortage 730 lower 3021 impossible 366 agree 1120
+Checked9.lean: OK
+443a8ae9903007a7bc0129f33ad8a3cd195f37fb49e586bdadac9fc0c47e3118  Checked9.lean
+PASS exact reconstruction of both decision trees
+'Ququart.signed_covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.zero_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.classical_of_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.pure_of_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.pairing_of_simulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.pairing_iff_simulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.frame_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.Local.repl_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.Local.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.Local.two_pivots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.Local.bracket_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.Local.bracket_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.Local.exceptional_is_new' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.Local.chart_repl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.Local.wins_of_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.Local.rule_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.Local.rule_simulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.Local.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.Local.plucker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.Algebra.step_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.Algebra.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.Algebra.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.Algebra.distinct' depends on axioms: [propext]
+'Ququart.Algebra.checked' depends on axioms: [propext]
+'Ququart.Algebra.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.Algebra.Old.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.Algebra.Extra.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.Algebra.Impossible.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.Algebra.oldCases_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.Coverage.certify8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.Coverage.coverage_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.Coverage.full_spans' depends on axioms: [propext]
+'Ququart.Coverage.checked8' depends on axioms: [propext, Quot.sound]
+'Ququart.Coverage.covers8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.Coverage.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.Coverage.positive_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.Coverage.old_length' depends on axioms: [propext]
+'Ququart.Algebra.moreCases_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.Algebra.badCases_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.Coverage.root_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.Coverage.spans9' depends on axioms: [propext]
+'Ququart.Coverage.ranked_eq' depends on axioms: [propext]
+'Ququart.Coverage.row_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.Coverage.pivot_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.Coverage.descent_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.independent_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.real_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.two_settings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.no_advantage_of_simulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.Coverage.all9checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.all_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.simulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.no_advantage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.universal_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.simulate_fin2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ququart.uniform_decoder' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS Ququart.no_advantage and Ququart.universal_pairing from regenerated proof terms
